@@ -1,0 +1,11 @@
+// Datos de Centros de exportacion por Nombre, Region, comuna y tonalaje exportado el ultimo semestre
+Salmontt Aysen;Región de Aysen;Aysen;50000
+Salmontt Multiexport;Región de Los Lagos; Puerto Montt;200000
+Salmontt Magallanes;Región de Magallanes;Porvenir;70000
+Salmontt Austral;Región de Los Lagos;Chiloe;140000
+Aquasalmontt;Región de Los Lagos;Osorno;110000
+Salmonttconcesiones;Region de Magallanes;Cabo de hornos;60000
+Cooke Salmontt;Region de Aysen;Cisnes;25000
+BlumarMontt;Region de Aysen;Aysen;45000
+MowiMontt;Region de Los Lagos;Llanquihue;500
+CermaqMontt;Region de Magallanes;Natales;1
